@@ -25,22 +25,22 @@ export const experience: ExperienceItem[] = [
   {
     id: "upwork-startup-associate",
     type: "work",
-    title: "Startup Ecosystem Associate",
+    title: "Freelance AI Consultant",
     organization: "Upwork",
     responsibilities: [
-      "Managed cross-functional communications, optimising workflows for client requests.",
-      "Supported operational events, ensuring adherence to service protocols.",
-      "Handled shift operations, balancing priorities and resolving client issues.",
+      "Defined technical specifications for AI model implementation, aligned with each client's business objectives.",
+      "Demonstrated AI products to diverse client groups, explaining the value of AI/ML workflows in clear terms.",
+      "Resolved complex technical queries within AI-enabled services.",
     ],
     contributions: [
-      "Optimised client request workflows, which reduced average response times during peak periods.",
-      "Ensured 100% compliance with service protocols during operational events, while maintaining service quality for over 50 participants per event.",
-      "Improved service accuracy scores by resolving complex client issues within the startup ecosystem.",
+      "Helped accelerate project delivery by agreeing clear technical specifications.",
+      "Helped clients understand how AI/ML workflows function and where they add value.",
+      "Maintained system reliability while increasing service accuracy and client satisfaction.",
     ],
     mission:
       "This freelance role on Upwork supported clients by improving the efficiency and quality of client interactions and request workflows, which contributed significantly to dependable service delivery across freelance work.",
     skillsDeveloped:
-      "Workflow Optimisation, Cross-functional Communication, Event Support, Operations Management, Client Issue Resolution, Service Protocol Compliance",
+      "AI Model Specification, AI/ML Workflows, Technical Demonstrations, Client Communication, Technical Problem Solving, System Reliability",
   },
   {
     id: "msc-robotics",
