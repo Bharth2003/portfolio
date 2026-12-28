@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     title: "Bharth K S | Robotics & AI Engineer",
     description:
       "AI Engineer specializing in Generative AI, LLM applications, Responsible AI, and robotics.\n Robotics Engineer with a focus on intelligent robotic systems, IoT, HRI, OpenCV and ROS.",
-    url: "https://bharthks.vercel.app",
+    url: "https://bharthportfolio.vercel.app",
     siteName: "Bharth K S Portfolio",
     type: "website",
   },

@@ -38,7 +38,7 @@ export const experience: ExperienceItem[] = [
       "Improved service accuracy scores by resolving complex client issues within the startup ecosystem.",
     ],
     mission:
-      "This position supported Venture Cafe's mission by improving the efficiency and quality of client interactions and event operations, which contributed significantly to service delivery and ecosystem support.",
+      "This freelance role on Upwork supported clients by improving the efficiency and quality of client interactions and request workflows, which contributed significantly to dependable service delivery across freelance work.",
     skillsDeveloped:
       "Workflow Optimisation, Cross-functional Communication, Event Support, Operations Management, Client Issue Resolution, Service Protocol Compliance",
   },

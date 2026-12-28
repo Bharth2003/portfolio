@@ -5,7 +5,7 @@ export const siteConfig: SiteConfig = {
   title: "Bharth K S | AI Engineer & Robotics Researcher",
   description:
     "AI Engineer and MSc Robotics student specializing in Generative AI, LLM applications, Responsible AI, and intelligent robotic systems.",
-  url: "https://bharthks.vercel.app",
+  url: "https://bharthportfolio.vercel.app",
   socials: {
     github: "https://github.com/Bharth2003",
     linkedin: "https://www.linkedin.com/in/bharthks29/",
